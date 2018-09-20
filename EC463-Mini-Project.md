@@ -11,7 +11,7 @@ Localhost: 3000
 ```
 ### Login Page
 When a user opens this website, the user will see the page below. The user can register by typing the username and password. The password must be longer than 6 characters, otherwise, a notice of "The password must be 6 characters long or more." shows. Besides, if the user register by a existing username, a notice of The email address is already in use by another account." will show. After the user signup by a combination of applicable username and password, the information will be stored in firebase Authentication API. The user can then signin after the website is closed. 
-![Alt text](Images/Login.png?raw=true "Login Page")
+![](Images/Login.png)
 ### Home Page
 After the user signs in or signup, the user enters the homepage. There are four buttons consisting of three rooms,  considering that the user is supposed to access multiple sources of temperature and humidity. The last button is to signout back to Login Page. Because the temperature and humidity datas are simulated, they are generated randomly and stored in mongodb and uploaded to mLab. 
 ![Alt text](Images/Homepage.png?raw=true "Home Page")
