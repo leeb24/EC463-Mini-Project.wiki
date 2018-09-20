@@ -1,4 +1,4 @@
-# Mini Project
+# Mini Project Report: Temperature and Humidity Plotter 
 
-## Mi
+## Login Page
 ### MI
